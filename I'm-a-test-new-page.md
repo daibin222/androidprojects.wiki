@@ -1,0 +1,1 @@
+Could I create a navigator for my wiki?
